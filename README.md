@@ -17,55 +17,38 @@
 | **Produtividade & Conversão (Dexco)** | **+30% de produtividade**, **−50% no tempo de entrega** e **−20% no abandono de carrinho** |
 
 > *Nota sobre contribuições públicas:* Minha atuação acontece na coordenação técnica de squads, governança de cloud/IA, FinOps e produtos corporativos em repositórios privados ou sob NDA — por isso o gráfico de commits públicos não reflete o volume real das entregas.
+> A linha do tempo e os cases abaixo resumem essa jornada.
 
 ---
 
-## 🏛️ Diferenciais na Prática (IA, Dados & Governança)
+## 🗺️ Trajetória Profissional
 
-- **Governança Corporativa de IA & LGPD:** Eliminei o uso disperso de IAs não homologadas (*shadow AI*) e implantei, junto à diretoria, o uso corporativo padronizado de IA com controles de privacidade/LGPD (sem treinamento sobre dados da empresa), integrado via **agentes, skills e MCP** (Azure DevOps, Asana, Figma, VS Code e Power BI) e capacitação prática para devs, dados, marketing, Scrum Masters e POs.
-- **Dados, MDM & Camada Gold:** Estruturei do zero a frente de dados do Grupo OTG (com imersão presencial inicial em Cuiabá/MT e gestão remota contínua), organizando a **camada Gold no BigQuery/Power BI** para tracking e comissionamento multinível do OTG Partners. Na Dexco, liderei o **MDM multimarca** de 8 marcas independentes e a criação de um **Data Lake em BigQuery** integrado a VTEX, Seller Center (Omnik) e ERP Linx.
-- **Arquitetura de E-commerce & Marketplace:** Conduzi a unificação das lojas B2C e B2E da **Casa Dexco** sobre estoque compartilhado (estoque próprio e parceiros), com ~12 tabelas dinâmicas de preço/sortimento por perfil de login e regras de decisão no carrinho.
-
----
-
-## 💼 Experiência Profissional
-
-### **Grupo OTG** · *ago/2025 – atual · Remoto*
-- **Coordenador de Tecnologia | Gestão de Projetos de TI** *(fev/2026 – atual)*
-  Coordenação técnica de squads multidisciplinares (front-end, back-end, full stack, mobile, QA e BD) em ambiente multi-cloud (GCP e AWS):
-  - **OTG Partners:** Escalado para **500K+ usuários, afiliados e subafiliados** com tracking e comissionamento multinível; eleito **Melhor Programa de Afiliados – BiS SiGMA América do Sul 2026**.
-  - **TyltyHUB:** Plataforma de tickets/apostas coletivas em ligas globais, com estruturação de QA multi-perfil (mobile/web) e gestão de backlog no Azure DevOps.
-  - **Pulse:** Plataforma interna de reconhecimento, cultura e gamificação estabilizada em produção.
-  - Ponte entre produto e engenharia, decisões de contratação de ferramentas/pessoas e mentoria em IA generativa.
-- **Analista de Tecnologia Sênior — Dados, Automações e Infraestrutura** *(nov/2025 – abr/2026)*
-  Reestruturação do time de tecnologia (separação de Dados e Dev) em ambiente GCP, centralização e roteamento automatizado de demandas no ClickUp, governança de acessos/ferramentas e organização da camada Gold no Power BI.
-- **Analista de Tecnologia Sênior — DevOps, SRE e Infraestrutura (R10 Score)** *(ago/2025 – abr/2026)*
-  Coordenação da migração cloud (**GCP → AWS**), FinOps (**~80% de redução de custos**), segregação DEV/STAGE/PROD em contas distintas, esteira CI/CD (GitHub Actions, Docker, ECS, Terraform), observabilidade (Prometheus, Grafana, Loki) e testes de carga com QA.
-
-### **Dexco** *(via Talent Four Consulting)* · *set/2022 – ago/2025 · Híbrido (São Paulo, SP)*
-- **Technical Product Owner Sênior**
-  Liderança técnica de squads (12 pessoas) nos e-commerces B2C e B2E das marcas Deca, Portinari, Castelatto, Duratex, Durafloor, Ceusa, Hydra e Casa Dexco. Unificação em loja única, customizações no checkout VTEX (ReactJS/TypeScript), integrações via APIs (ERP Linx, Omnik, Pagar.me, Salesforce, Zendesk, Talkdesk, GA4) validadas no Postman, **+30% de produtividade**, **−50% no tempo de entrega** e **−20% no abandono de carrinho** (Insider + A/B Testing).
-
-### **e-volve.one** · *fev/2021 – ago/2022 · Híbrido (Campinas, SP)*
-- **Squad Leader Sênior**
-  Conexão de 100+ talentos tech com startups da América do Sul, EUA e Europa; estruturação ágil (Scrum/Kanban), benchmarking global de skills e iniciativas de diversidade.
-
-### **Experiências Anteriores** *(2005 – 2021)*
-- **Porto** *(Trabalho Temporário · dez/2020 – fev/2021)* — Promotor de Produtos Digitais (conteúdo digital, SEO e geração de leads).
-- **VESTE S/A** *(fev/2020 – abr/2020)* — Analista de Inovações (dashboards automatizados em Looker Studio com Python e SQL para 7 departamentos, reduzindo análise de 24h para tempo real; facilitação Scrum/OKRs).
-- **Autônomo** *(out/2018 – jan/2020)* — Analista de Tecnologia (implantação e customização de sistemas contábeis e financeiros).
-- **Castellar Assis · UniHosp · Yalazu** *(fev/2005 – set/2018)* — Atuação nas áreas contábil, fiscal, financeira e paralegal.
+| Período | Empresa | Cargo | Destaques |
+|---|---|---|---|
+| **ago/2025 – atual** | **Grupo OTG** | Ecossistema de mídia esportiva digital e iGaming | Múltiplas frentes estratégicas de tecnologia, produto, dados, IA e infraestrutura |
+| ↳ fev/2026 – atual | **Grupo OTG** | Coordenador de Tecnologia · Gestão de Projetos de TI | Coordenação técnica de squads multidisciplinares em ambiente multi-cloud (GCP/AWS): **OTG Partners** (500K+ usuários/afiliados, eleito Melhor Programa de Afiliados na BiS SiGMA América do Sul 2026), **TyltyHUB** (QA estruturado no Azure DevOps) e **Pulse** (em produção). Governança corporativa de IA/LGPD (agentes, skills e MCP) e contratação de ferramentas/pessoas |
+| ↳ nov/2025 – abr/2026 | **Grupo OTG** | Analista de Tecnologia Sênior — Dados, Automações e Infra | Estruturação do time de dados do zero (imersão em Cuiabá/MT + gestão remota), separação Dados/Dev em GCP, roteamento automatizado no ClickUp, governança de acessos/ferramentas e organização da **camada Gold no BigQuery/Power BI** |
+| ↳ ago/2025 – abr/2026 | **R10 Score** (Grupo OTG) | Analista de Tecnologia Sênior — DevOps, SRE e Infra | Migração **GCP → AWS**, **~80% de redução nos custos de AWS** (FinOps, GP2→GP3, auto-scaling, automações DEV/QA), contas segregadas (DEV/STAGE/PROD), CI/CD (GitHub Actions, Docker, ECS, Terraform), observabilidade (Prometheus, Grafana, Loki) e escala em tempo real (**100K → 1M+ usuários**, P99 < 300ms) |
+| set/2022 – ago/2025 | **Dexco** (via Talent Four) | Technical Product Owner Sênior | Liderança técnica de squads (12 pessoas) nos e-commerces B2C/B2E (Deca, Portinari, Duratex, Hydra, Casa Dexco e outras). Loja única VTEX (estoque próprio e parceiros, ~12 tabelas dinâmicas de preço/sortimento), MDM multimarca + Data Lake em BigQuery, integrações via APIs (ERP Linx, Omnik, Pagar.me, Salesforce), **+30% de produtividade**, **−50% no tempo de entrega** e **−20% no abandono de carrinho** |
+| fev/2021 – ago/2022 | **e-volve.one** | Squad Leader Sênior | Conexão de 100+ talentos tech com startups da América do Sul, EUA e Europa; estruturação ágil (Scrum/Kanban), benchmarking global de skills e iniciativas de diversidade |
+| dez/2020 – fev/2021 | **Porto** *(Trabalho Temporário)* | Promotor de Produtos Digitais | Divulgação de produtos digitais, produção de conteúdo otimizado para SEO e geração de leads |
+| fev/2020 – abr/2020 | **VESTE S/A** | Analista de Inovações | Dashboards automatizados em Looker Studio (Python e SQL) para 7 departamentos (análise de 24h para tempo real) e facilitação Scrum/OKRs |
+| out/2018 – jan/2020 | **Autônomo** | Analista de Tecnologia | Implantação e customização de sistemas contábeis e financeiros com foco em eficiência operacional e conformidade |
+| fev/2005 – set/2018 | **Castellar Assis · UniHosp · Yalazu** | Contábil, Fiscal & Paralegal | Base sólida em rotinas contábeis, fiscais, financeiras e paralegais |
 
 ---
 
-## 🚀 Projetos em Destaque
+## 🚀 Cases & Projetos em Destaque
 
-- **OTG Partners** — Plataforma de afiliados premiada na BiS SiGMA América do Sul 2026 ([partners.grupootg.com](https://partners.grupootg.com/))
-- **Reestruturação AWS & FinOps (R10 Score)** — Migração GCP → AWS, −80% custos e SRE/Observabilidade ([r10score.com](https://r10score.com/))
-- **TyltyHUB** — Experiência do apostador em iGaming com QA estruturado no Azure DevOps ([app.tyltyhub.com](https://app.tyltyhub.com/))
-- **Pulse** — Plataforma interna de reconhecimento e gamificação do Grupo OTG
-- **Casa Dexco (B2C/B2E)** — Loja única VTEX, Data Lake BigQuery e integrações ERP/Marketplace ([casadexco.com.br](https://www.casadexco.com.br/))
-- **Último Continue** — Portal colaborativo de games e cultura pop com curadoria por IA + editores humanos e acessibilidade (VLibras) ([ultimocontinue.com.br](https://www.ultimocontinue.com.br/))
+- **OTG Partners (Escala & Premiação):** 500K+ usuários, afiliados e subafiliados com camada Gold de dados e comissionamento multinível — eleito **Melhor Programa de Afiliados na BiS SiGMA América do Sul 2026** ([partners.grupootg.com](https://partners.grupootg.com/))
+- **Migração Cloud, SRE & FinOps (R10 Score):** Migração **GCP → AWS**, **~80% de redução de custos**, contas segregadas, CI/CD (Terraform/ECS) e sustentação de **1M+ usuários simultâneos** (P99 < 300ms; picos de 500K+ / 5.000+ eventos/s) ([r10score.com](https://r10score.com/))
+- **Governança Corporativa de IA & LGPD:** Eliminação de *shadow AI* e implantação corporativa padronizada de IA sob controles de LGPD, integrada via **agentes, skills e MCP** (Azure DevOps, Asana, Figma, VS Code, Power BI) com capacitação de squads
+- **Dados, MDM & Camada Gold:** Estruturação da frente de dados e camada Gold no Grupo OTG (BigQuery/Power BI); na Dexco, **MDM multimarca** de 8 marcas independentes e **Data Lake em BigQuery** integrado a VTEX, Seller Center e ERP Linx
+- **Casa Dexco (Loja Única B2C/B2E):** Unificação de e-commerces VTEX sobre estoque próprio e parceiros, ~12 tabelas dinâmicas de preço/sortimento por perfil, regras de decisão no carrinho e **−20% no abandono de carrinho** ([casadexco.com.br](https://www.casadexco.com.br/))
+- **TyltyHUB & Pulse:** Coordenação técnica de produto, QA multi-perfil no Azure DevOps (TyltyHUB) e plataforma interna de reconhecimento e gamificação em produção (Pulse) ([app.tyltyhub.com](https://app.tyltyhub.com/))
+- **Último Continue:** Portal colaborativo de games e cultura pop com curadoria por IA + editores humanos e acessibilidade (VLibras) ([ultimocontinue.com.br](https://www.ultimocontinue.com.br/))
+
+👉 Todos os detalhes, cases e recomendações em [victortarriga.github.io](https://victortarriga.github.io/)
 
 ---
 
