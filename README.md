@@ -1,6 +1,6 @@
 # Olá, eu sou o Victor Tarriga 👋
 
-**Coordenador de Tecnologia · Gestão de Projetos de TI · IA Generativa, Cloud & FinOps** — 20+ anos de experiência, CSPO® e 29 certificações.
+**Coordenador de Tecnologia · Gestão de Projetos de TI · IA Generativa, Cloud & FinOps** — 20+ anos de experiência, CSPO® e 40 certificações.
 Atuação remota, baseado em Santo André/SP, Brasil 🇧🇷.
 
 [🌐 Portfólio Completo](https://victortarriga.github.io/) · [💼 LinkedIn](https://www.linkedin.com/in/victortarriga)
@@ -49,11 +49,56 @@ Atuação remota, baseado em Santo André/SP, Brasil 🇧🇷.
 
 ---
 
-## 🎓 Formação & Certificações
+## 🎓 Formação Acadêmica
 
-- **Análise e Desenvolvimento de Sistemas** — Impacta Tecnologia
-- **Ciências Contábeis** — Anhanguera Educacional
-- **29+ certificações**, incluindo **CSPO®** (Scrum Alliance), **Artificial Intelligence Fundamentals** (IBM), **CC50** (Harvard / Fundação Estudar), **Workflow Specialist** (Asana) e **DEPC / KIKF** (Certiprof).
+- **Análise e Desenvolvimento de Sistemas** — Impacta Tecnologia (ago/2019 – jun/2021)
+- **Ciências Contábeis** — Anhanguera Educacional (fev/2015 – dez/2019)
+- **Curso Superior de Tecnologia (CST) em Music Performance** — Fundação das Artes de São Caetano do Sul (jan/2010 – dez/2010 · não concluído)
+
+---
+
+## 📜 Certificações (40)
+
+- **Claude Academy: Claude Code in action** — Anthropic (dez/2026)
+- **Claude Academy: Claude Platform 101** — Anthropic (dez/2026)
+- **Claude Academy: Introduction to Claude Tag** — Anthropic (dez/2026)
+- **Claude Academy: Introduction to Claude Cowork** — Anthropic (dez/2026)
+- **Claude Academy: Claude Code 101** — Anthropic (dez/2026)
+- **Claude Academy: Claude 101** — Anthropic (dez/2026)
+- **Workflow Specialist Certificate** — Asana (mar/2025)
+- **Certified Scrum Product Owner® (CSPO)** — Scrum Alliance (fev/2025)
+- **Artificial Intelligence Fundamentals** — IBM (set/2024)
+- **Formando Campeões: Liderança F.C.** — Escola Conquer (abr/2023)
+- **CC50: Introdução à Ciência da Computação — O Curso de Harvard, no Brasil** — Fundação Estudar (abr/2023)
+- **Fundamentos Básicos do SAP** — Ka Solution (nov/2022)
+- **Design Thinking** — FIAP (out/2022)
+- **Certificação Scrum Master** — Udemy (jul/2022)
+- **OKR: Metodologia e Aplicação** — Udemy (set/2021)
+- **Inteligência Emocional** — Everlearn (ago/2021)
+- **DevOps & Agile Culture** — FIAP (mar/2021)
+- **Conceitos e Características de Projetos** — Fundação Getulio Vargas (out/2020)
+- **Kanban Foundation (KIKF)™** — Certiprof (set/2020)
+- **Competências Profissionais, Emocionais e Tecnológicas** — PUCRS (ago/2020)
+- **Produtos Digitais** — Crescere (ago/2020)
+- **Fundamentos da Gestão de TI** — Fundação Getulio Vargas (ago/2020)
+- **DevOps Essentials Professional Certificate (DEPC)** — Certiprof (ago/2020)
+- **Estratégia Corporativa e Gestão de Projetos** — Universidade Presbiteriana Mackenzie (ago/2020)
+- **CertiProf Continuous Learner** — Certiprof (ago/2020)
+- **Agile Project Management** — Universidade Presbiteriana Mackenzie (jul/2020)
+- **Google Analytics para Iniciantes** — Google (jul/2020)
+- **Marketing em Mídias Sociais** — HP (jul/2020)
+- **Gestão de Relacionamento com Clientes (CRM)** — HP (jun/2020)
+- **Scrum Foundation Professional Certificate** — Certiprof (jun/2020)
+- **Fundamentos de ITIL** — Fundação Bradesco (jun/2020)
+- **How to Manage Clusters in Databricks** — Databricks (abr/2020)
+- **Administration on AWS Databricks** — Databricks (abr/2020)
+- **Introduction to Unified Data Analytics with Databricks** — Databricks (mar/2020)
+- **Managed Delta Lake** — Databricks (mar/2020)
+- **MLFlow: Managing the Machine Learning Lifecycle** — Databricks (mar/2020)
+- **Design Thinking: Foundational Skills and Mindsets of Design Thinking** — IDEO (mar/2020)
+- **Gestão Ágil com Scrum** — Udemy (mar/2020)
+- **Product Masterclass: How to Build Digital Products** — Product School (mar/2020)
+- **Scrum Fundamentals Certified** — VMEdu.com (mar/2020)
 
 ---
 
