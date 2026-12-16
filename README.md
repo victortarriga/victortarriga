@@ -3,7 +3,7 @@
 **Coordenador de Tecnologia · Gestão de Projetos de TI · IA Generativa, Cloud & FinOps**
 20+ anos de experiência · CSPO® · 40 certificações · Santo André/SP, Brasil 🇧🇷 (Remoto)
 
-[🌐 Portfólio Completo](https://victortarriga.github.io/) · [📄 Currículo (PDF)](https://victortarriga.github.io/?cv=1) · [💼 LinkedIn](https://www.linkedin.com/in/victortarriga)
+[🔗 Portfólio Completo](https://victortarriga.github.io/) · [📑 Currículo (PDF)](https://victortarriga.github.io/?cv=1) · [🪪 LinkedIn](https://www.linkedin.com/in/victortarriga)
 
 ---
 
@@ -21,7 +21,7 @@
 
 ---
 
-## 🗺️ Trajetória Profissional
+## 💼 Trajetória Profissional
 
 | Período | Empresa | Cargo | Destaques |
 |---|---|---|---|
@@ -38,7 +38,7 @@
 
 ---
 
-## 🚀 Cases & Projetos em Destaque
+## 🎯 Cases & Projetos em Destaque
 
 - **OTG Partners (Escala & Premiação):** 500K+ usuários, afiliados e subafiliados com camada Gold de dados e comissionamento multinível — eleito **Melhor Programa de Afiliados na BiS SiGMA América do Sul 2026** ([partners.grupootg.com](https://partners.grupootg.com/))
 - **Migração Cloud, SRE & FinOps (R10 Score):** Migração **GCP → AWS**, **~80% de redução de custos**, contas segregadas, CI/CD (Terraform/ECS) e sustentação de **1M+ usuários simultâneos** (P99 < 300ms; picos de 500K+ / 5.000+ eventos/s) ([r10score.com](https://r10score.com/))
@@ -52,7 +52,7 @@
 
 ---
 
-## 🧰 Competências & Ferramentas
+## 🛠️ Competências & Ferramentas
 
 - **Cloud, SRE & DevOps:** AWS · GCP · FinOps · Terraform (IaC) · Docker · Amazon ECS · GitHub Actions · CI/CD · Prometheus · Grafana · Loki
 - **IA & Automação:** IA Generativa · Agentes · MCP · Skills · LLMs Locais (DeepSeek, Gemma, Llama) · n8n · Zapier
@@ -115,7 +115,7 @@
 
 ---
 
-## 💬 Reconhecimentos & Recomendações
+## 🏆 Reconhecimentos & Recomendações
 
 - **Prêmio BiS SiGMA América do Sul 2026** — *Melhor Programa de Afiliados* (OTG Partners / Grupo OTG)
 - **7 recomendações recebidas no LinkedIn** de gestores, Product Managers e pares (Dexco, e-volve e parceiros) — disponíveis na íntegra em [victortarriga.github.io](https://victortarriga.github.io/) e no [LinkedIn](https://www.linkedin.com/in/victortarriga).
