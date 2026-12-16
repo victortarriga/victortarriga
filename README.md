@@ -3,7 +3,7 @@
 **Coordenador de Tecnologia · Gestão de Projetos de TI · IA Generativa, Cloud & FinOps** — 20+ anos de experiência, CSPO® e 40 certificações.
 Atuação remota, baseado em Santo André/SP, Brasil 🇧🇷.
 
-[🌐 Portfólio Completo](https://victortarriga.github.io/) · [💼 LinkedIn](https://www.linkedin.com/in/victortarriga)
+[🌐 Portfólio Completo](https://victortarriga.github.io/) · [📄 Currículo (PDF)](https://victortarriga.github.io/?cv=1) · [💼 LinkedIn](https://www.linkedin.com/in/victortarriga)
 
 > A maior parte do meu trabalho envolve coordenação técnica de squads, governança cloud, FinOps e produtos corporativos em repositórios privados ou sob NDA — por isso, o gráfico de contribuições públicas não conta toda a história.
 > A linha do tempo e os cases abaixo resumem essa jornada.
